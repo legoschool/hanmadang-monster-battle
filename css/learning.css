@@ -311,3 +311,14 @@ body.learning-page {
 
 /* Account controls are in the header; keep the shared SDK badge from covering tasks. */
 .learning-page #hub-identity-status { display: none !important; }
+
+.trail-log{margin:1rem 0;padding:16px;border:1px solid #9bbca8;border-radius:16px;background:#e8f6eb;color:#153f2c}
+.trail-log progress{display:block;width:100%;height:16px;margin:8px 0 14px;accent-color:#1b7346}
+.trail-log p{margin:0;line-height:1.55}
+.trail-log .muted{margin-top:12px}
+#learning :is(.feedback,.hint,.question-panel,.trail-log){scroll-margin:20px 0 80px}
+#learning button[data-choice]{touch-action:manipulation}
+@media(max-width:650px){#learning .trail-log .button-row{display:grid;grid-template-columns:minmax(0,1fr)}
+#learning .button-row>*{max-width:100%;white-space:normal;overflow-wrap:anywhere}
+#learning :is(.button-row button, .answer){min-height:48px}
+#learning textarea{font-size:16px}}
